@@ -1,6 +1,6 @@
 {
   "openingBalance": 0,
-  "nextPlayer": 1,
+  "nextPlayer": 2,
   "rounds": [
     {
       "id": "Jornada 1",
@@ -2082,6 +2082,140 @@
           "amount": 0
         }
       ]
+    },
+    {
+      "id": "Jornada 25",
+      "dateStart": "2026-11-28",
+      "date": "2026-11-29",
+      "player": "Antonio",
+      "cost": 24,
+      "prize": null,
+      "matches": [
+        {
+          "home": "Betis",
+          "away": "Rayo Vallecano",
+          "picks": "1",
+          "result": null
+        },
+        {
+          "home": "Málaga",
+          "away": "Athletic Club",
+          "picks": "1",
+          "result": null
+        },
+        {
+          "home": "Elche",
+          "away": "At. Madrid",
+          "picks": "1X",
+          "result": null
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Alavés",
+          "picks": "1",
+          "result": null
+        },
+        {
+          "home": "Valencia",
+          "away": "Osasuna",
+          "picks": "1X",
+          "result": null
+        },
+        {
+          "home": "Deportivo",
+          "away": "Barcelona",
+          "picks": "2",
+          "result": null
+        },
+        {
+          "home": "Celta",
+          "away": "Villarreal",
+          "picks": "1",
+          "result": null
+        },
+        {
+          "home": "Real Sociedad",
+          "away": "Sevilla",
+          "picks": "1",
+          "result": null
+        },
+        {
+          "home": "Las Palmas",
+          "away": "Andorra",
+          "picks": "1",
+          "result": null
+        },
+        {
+          "home": "Albacete",
+          "away": "Tenerife",
+          "picks": "1X",
+          "result": null
+        },
+        {
+          "home": "Eibar",
+          "away": "Burgos",
+          "picks": "1",
+          "result": null
+        },
+        {
+          "home": "Granada",
+          "away": "Ceuta",
+          "picks": "1X",
+          "result": null
+        },
+        {
+          "home": "Mallorca",
+          "away": "Castellón",
+          "picks": "1",
+          "result": null
+        },
+        {
+          "home": "Almería",
+          "away": "Sporting",
+          "picks": "1X",
+          "result": null
+        }
+      ],
+      "columns": [
+        "11111211111111",
+        "1111121111111X",
+        "11111211111X11",
+        "11111211111X1X",
+        "111112111X1111",
+        "111112111X111X",
+        "111112111X1X11",
+        "111112111X1X1X",
+        "1111X211111111",
+        "1111X21111111X",
+        "1111X211111X11",
+        "1111X211111X1X",
+        "1111X2111X1111",
+        "1111X2111X111X",
+        "1111X2111X1X11",
+        "1111X2111X1X1X",
+        "11X11211111111",
+        "11X1121111111X",
+        "11X11211111X11",
+        "11X11211111X1X",
+        "11X112111X1111",
+        "11X112111X111X",
+        "11X112111X1X11",
+        "11X112111X1X1X",
+        "11X1X211111111",
+        "11X1X21111111X",
+        "11X1X211111X11",
+        "11X1X211111X1X",
+        "11X1X2111X1111",
+        "11X1X2111X111X",
+        "11X1X2111X1X11",
+        "11X1X2111X1X1X"
+      ],
+      "pleno": {
+        "home": "Espanyol",
+        "away": "Getafe",
+        "prediction": "1-1",
+        "result": null
+      }
     }
   ],
   "withdrawals": []
