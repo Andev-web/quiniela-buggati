@@ -1,6 +1,6 @@
 {
   "openingBalance": 0,
-  "nextPlayer": 4,
+  "nextPlayer": 0,
   "rounds": [
     {
       "id": "Jornada 1",
@@ -1748,6 +1748,172 @@
           "hits": 10,
           "winners": 89116,
           "amount": 3.41
+        }
+      ]
+    },
+    {
+      "id": "Jornada 23",
+      "dateStart": "2026-11-21",
+      "date": "2026-11-22",
+      "player": "Andrés",
+      "cost": 24,
+      "prize": 0,
+      "matches": [
+        {
+          "home": "Alavés",
+          "away": "Deportivo",
+          "picks": "1X",
+          "result": "1"
+        },
+        {
+          "home": "Rayo Vallecano",
+          "away": "Valencia",
+          "picks": "1X",
+          "result": "2"
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Celta",
+          "picks": "1",
+          "result": "1"
+        },
+        {
+          "home": "Barcelona",
+          "away": "Villarreal",
+          "picks": "1",
+          "result": "1"
+        },
+        {
+          "home": "Racing Santander",
+          "away": "Real Sociedad",
+          "picks": "X2",
+          "result": "1"
+        },
+        {
+          "home": "Osasuna",
+          "away": "Málaga",
+          "picks": "1",
+          "result": "1"
+        },
+        {
+          "home": "Getafe",
+          "away": "At. Madrid",
+          "picks": "2",
+          "result": "2"
+        },
+        {
+          "home": "Tenerife",
+          "away": "Mallorca",
+          "picks": "X2",
+          "result": "X"
+        },
+        {
+          "home": "Sporting",
+          "away": "Las Palmas",
+          "picks": "1X",
+          "result": "2"
+        },
+        {
+          "home": "Girona",
+          "away": "Eibar",
+          "picks": "1",
+          "result": "1"
+        },
+        {
+          "home": "Eibar (F)",
+          "away": "At. Madrid (F)",
+          "picks": "2",
+          "result": "2"
+        },
+        {
+          "home": "Granada (F)",
+          "away": "Real Madrid (F)",
+          "picks": "2",
+          "result": "2"
+        },
+        {
+          "home": "Real Sociedad (F)",
+          "away": "Sevilla (F)",
+          "picks": "1",
+          "result": "1"
+        },
+        {
+          "home": "Tenerife (F)",
+          "away": "Madrid CFF (F)",
+          "picks": "1",
+          "result": "2"
+        }
+      ],
+      "columns": [
+        "1111X12X112211",
+        "1111X12XX12211",
+        "1111X122112211",
+        "1111X122X12211",
+        "1111212X112211",
+        "1111212XX12211",
+        "11112122112211",
+        "11112122X12211",
+        "1X11X12X112211",
+        "1X11X12XX12211",
+        "1X11X122112211",
+        "1X11X122X12211",
+        "1X11212X112211",
+        "1X11212XX12211",
+        "1X112122112211",
+        "1X112122X12211",
+        "X111X12X112211",
+        "X111X12XX12211",
+        "X111X122112211",
+        "X111X122X12211",
+        "X111212X112211",
+        "X111212XX12211",
+        "X1112122112211",
+        "X1112122X12211",
+        "XX11X12X112211",
+        "XX11X12XX12211",
+        "XX11X122112211",
+        "XX11X122X12211",
+        "XX11212X112211",
+        "XX11212XX12211",
+        "XX112122112211",
+        "XX112122X12211"
+      ],
+      "pleno": {
+        "home": "Sevilla",
+        "away": "Betis",
+        "prediction": "1-2",
+        "result": "1-1"
+      },
+      "scrutiny": [
+        {
+          "hits": 15,
+          "winners": 30,
+          "amount": 14696.74
+        },
+        {
+          "hits": 14,
+          "winners": 152,
+          "amount": 3095.06
+        },
+        {
+          "hits": 13,
+          "winners": 3105,
+          "amount": 71.02
+        },
+        {
+          "hits": 12,
+          "winners": 28917,
+          "amount": 7.63
+        },
+        {
+          "hits": 11,
+          "winners": 148971,
+          "amount": 1.48
+        },
+        {
+          "hits": 10,
+          "winners": 455229,
+          "amount": 0
         }
       ]
     }
