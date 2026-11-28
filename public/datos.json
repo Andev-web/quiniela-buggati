@@ -1,6 +1,6 @@
 {
   "openingBalance": 0,
-  "nextPlayer": 0,
+  "nextPlayer": 1,
   "rounds": [
     {
       "id": "Jornada 1",
@@ -1882,6 +1882,172 @@
         "home": "Sevilla",
         "away": "Betis",
         "prediction": "1-2",
+        "result": "1-1"
+      },
+      "scrutiny": [
+        {
+          "hits": 15,
+          "winners": 30,
+          "amount": 14696.74
+        },
+        {
+          "hits": 14,
+          "winners": 152,
+          "amount": 3095.06
+        },
+        {
+          "hits": 13,
+          "winners": 3105,
+          "amount": 71.02
+        },
+        {
+          "hits": 12,
+          "winners": 28917,
+          "amount": 7.63
+        },
+        {
+          "hits": 11,
+          "winners": 148971,
+          "amount": 1.48
+        },
+        {
+          "hits": 10,
+          "winners": 455229,
+          "amount": 0
+        }
+      ]
+    },
+    {
+      "id": "Jornada 23 · Miguel",
+      "dateStart": "2026-11-21",
+      "date": "2026-11-22",
+      "player": "Miguel",
+      "cost": 24,
+      "prize": 0,
+      "matches": [
+        {
+          "home": "Alavés",
+          "away": "Deportivo",
+          "picks": "X",
+          "result": "1"
+        },
+        {
+          "home": "Rayo Vallecano",
+          "away": "Valencia",
+          "picks": "1X",
+          "result": "2"
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Celta",
+          "picks": "1",
+          "result": "1"
+        },
+        {
+          "home": "Barcelona",
+          "away": "Villarreal",
+          "picks": "1X",
+          "result": "1"
+        },
+        {
+          "home": "Racing Santander",
+          "away": "Real Sociedad",
+          "picks": "2",
+          "result": "1"
+        },
+        {
+          "home": "Osasuna",
+          "away": "Málaga",
+          "picks": "1",
+          "result": "1"
+        },
+        {
+          "home": "Getafe",
+          "away": "At. Madrid",
+          "picks": "2",
+          "result": "2"
+        },
+        {
+          "home": "Tenerife",
+          "away": "Mallorca",
+          "picks": "X2",
+          "result": "X"
+        },
+        {
+          "home": "Sporting",
+          "away": "Las Palmas",
+          "picks": "1",
+          "result": "2"
+        },
+        {
+          "home": "Girona",
+          "away": "Eibar",
+          "picks": "1",
+          "result": "1"
+        },
+        {
+          "home": "Eibar (F)",
+          "away": "At. Madrid (F)",
+          "picks": "2",
+          "result": "2"
+        },
+        {
+          "home": "Granada (F)",
+          "away": "Real Madrid (F)",
+          "picks": "2",
+          "result": "2"
+        },
+        {
+          "home": "Real Sociedad (F)",
+          "away": "Sevilla (F)",
+          "picks": "12",
+          "result": "1"
+        },
+        {
+          "home": "Tenerife (F)",
+          "away": "Madrid CFF (F)",
+          "picks": "1X",
+          "result": "2"
+        }
+      ],
+      "columns": [
+        "X111212X112211",
+        "X111212X11221X",
+        "X111212X112221",
+        "X111212X11222X",
+        "X1112122112211",
+        "X111212211221X",
+        "X1112122112221",
+        "X111212211222X",
+        "X11X212X112211",
+        "X11X212X11221X",
+        "X11X212X112221",
+        "X11X212X11222X",
+        "X11X2122112211",
+        "X11X212211221X",
+        "X11X2122112221",
+        "X11X212211222X",
+        "XX11212X112211",
+        "XX11212X11221X",
+        "XX11212X112221",
+        "XX11212X11222X",
+        "XX112122112211",
+        "XX11212211221X",
+        "XX112122112221",
+        "XX11212211222X",
+        "XX1X212X112211",
+        "XX1X212X11221X",
+        "XX1X212X112221",
+        "XX1X212X11222X",
+        "XX1X2122112211",
+        "XX1X212211221X",
+        "XX1X2122112221",
+        "XX1X212211222X"
+      ],
+      "pleno": {
+        "home": "Sevilla",
+        "away": "Betis",
+        "prediction": "1-0",
         "result": "1-1"
       },
       "scrutiny": [
